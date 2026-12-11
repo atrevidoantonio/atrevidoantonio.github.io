@@ -8,335 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet" />
-  <style>
-    :root {
-      --paper: #faf9f6;
-      --ink: #161616;
-      --ink-secondary: #43423f;
-      --ink-muted: #6c6a64;
-      --accent: #6b1f1a;
-      --accent-hover: #491310;
-    }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    html {
-      font-size: 16px;
-      scroll-behavior: smooth;
-    }
-
-    body {
-      background-color: var(--paper);
-      color: var(--ink);
-      font-family: "EB Garamond", Georgia, "Times New Roman", serif;
-      line-height: 1.7;
-      -webkit-font-smoothing: antialiased;
-    }
-
-    .wrapper {
-      max-width: 900px;
-      margin: 0 auto;
-      padding: 0 2rem;
-    }
-
-    /* Navigation */
-    .site-header {
-      padding: 1.75rem 0 1rem;
-      font-family: "Source Sans 3", -apple-system, BlinkMacSystemFont, sans-serif;
-    }
-
-    .site-header-inner {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 1rem;
-    }
-
-    .site-brand {
-      font-family: "EB Garamond", Georgia, serif;
-      font-size: 1.2rem;
-      font-weight: 500;
-      color: var(--ink);
-      text-decoration: none;
-      letter-spacing: -0.01em;
-    }
-
-    .site-nav {
-      display: flex;
-      gap: 1.75rem;
-      list-style: none;
-      font-size: 0.8rem;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-    }
-
-    .site-nav a {
-      color: var(--ink-secondary);
-      text-decoration: none;
-      transition: color 0.15s ease;
-    }
-
-    .site-nav a:hover,
-    .site-nav a.active {
-      color: var(--accent);
-    }
-
-    /* Masthead */
-    .masthead {
-      padding: 3.75rem 0 2.5rem;
-    }
-
-    .series-label {
-      font-family: "Source Sans 3", -apple-system, BlinkMacSystemFont, sans-serif;
-      font-size: 0.78rem;
-      font-weight: 600;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      color: var(--accent);
-      margin-bottom: 1rem;
-      display: block;
-    }
-
-    .masthead h1 {
-      font-size: clamp(2.2rem, 4.4vw, 3.15rem);
-      font-weight: 500;
-      line-height: 1.15;
-      letter-spacing: -0.015em;
-      color: var(--ink);
-      margin-bottom: 1.25rem;
-      max-width: 800px;
-    }
-
-    .lead {
-      font-size: 1.24rem;
-      color: var(--ink-secondary);
-      max-width: 730px;
-      line-height: 1.6;
-    }
-
-    /* Two-column sections */
-    .editorial-section {
-      padding: 2.5rem 0;
-      display: grid;
-      grid-template-columns: 185px 1fr;
-      gap: 2rem;
-    }
-
-    .section-kicker {
-      font-family: "Source Sans 3", -apple-system, BlinkMacSystemFont, sans-serif;
-      font-size: 0.76rem;
-      font-weight: 600;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: var(--ink-muted);
-      padding-top: 0.35rem;
-    }
-
-    .prose p {
-      font-size: 1.12rem;
-      color: var(--ink);
-      margin-bottom: 1rem;
-    }
-
-    .prose p:last-child {
-      margin-bottom: 0;
-    }
-
-    /* Works Catalogue */
-    .works-section {
-      padding: 2rem 0 1.5rem;
-    }
-
-    .entry {
-      display: grid;
-      grid-template-columns: 185px 1fr;
-      gap: 2rem;
-      padding: 2.25rem 0;
-    }
-
-    .entry-meta {
-      font-family: "Source Sans 3", -apple-system, BlinkMacSystemFont, sans-serif;
-      padding-top: 0.25rem;
-    }
-
-    .entry-years {
-      font-family: "EB Garamond", Georgia, serif;
-      font-size: 1.2rem;
-      font-style: italic;
-      color: var(--accent);
-      display: block;
-      margin-bottom: 0.3rem;
-    }
-
-    .entry-category {
-      font-size: 0.74rem;
-      font-weight: 600;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      color: var(--ink-muted);
-      line-height: 1.45;
-      display: block;
-    }
-
-    .entry-content h2 {
-      font-size: 1.65rem;
-      font-weight: 500;
-      line-height: 1.25;
-      margin-bottom: 0.75rem;
-    }
-
-    .entry-content h2 a {
-      color: var(--ink);
-      text-decoration: none;
-      transition: color 0.15s ease;
-    }
-
-    .entry-content h2 a:hover {
-      color: var(--accent);
-    }
-
-    .entry-content p {
-      font-size: 1.1rem;
-      color: var(--ink-secondary);
-      margin-bottom: 1.1rem;
-    }
-
-    .see-link {
-      font-family: "Source Sans 3", -apple-system, BlinkMacSystemFont, sans-serif;
-      font-size: 0.84rem;
-      font-weight: 600;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: var(--accent);
-      text-decoration: none;
-      transition: color 0.15s ease;
-    }
-
-    .see-link:hover {
-      color: var(--accent-hover);
-      text-decoration: underline;
-      text-underline-offset: 4px;
-    }
-
-    /* Associated Writing */
-    .bib-title {
-      font-size: 1.32rem;
-      font-weight: 500;
-      line-height: 1.35;
-      margin-bottom: 0.3rem;
-    }
-
-    .bib-title a {
-      color: var(--ink);
-      text-decoration: none;
-      transition: color 0.15s ease;
-    }
-
-    .bib-title a:hover {
-      color: var(--accent);
-    }
-
-    .bib-pub {
-      font-family: "Source Sans 3", -apple-system, BlinkMacSystemFont, sans-serif;
-      font-size: 0.84rem;
-      color: var(--ink-muted);
-      margin-bottom: 0.65rem;
-    }
-
-    .bib-desc {
-      font-size: 1.06rem;
-      color: var(--ink-secondary);
-    }
-
-    /* Sources List */
-    .source-group {
-      margin-bottom: 2rem;
-    }
-
-    .source-group:last-child {
-      margin-bottom: 0;
-    }
-
-    .source-group h3 {
-      font-family: "Source Sans 3", -apple-system, BlinkMacSystemFont, sans-serif;
-      font-size: 0.78rem;
-      font-weight: 600;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      color: var(--ink);
-      margin-bottom: 0.85rem;
-    }
-
-    .source-list {
-      list-style: none;
-    }
-
-    .source-list li {
-      font-size: 1.02rem;
-      color: var(--ink-secondary);
-      margin-bottom: 0.75rem;
-      line-height: 1.6;
-    }
-
-    .source-list li:last-child {
-      margin-bottom: 0;
-    }
-
-    .source-list a {
-      color: var(--accent);
-      text-decoration: none;
-    }
-
-    .source-list a:hover {
-      text-decoration: underline;
-      text-underline-offset: 3px;
-    }
-
-    /* Footer */
-    footer.colophon {
-      padding: 3rem 0 3.5rem;
-      font-family: "Source Sans 3", -apple-system, BlinkMacSystemFont, sans-serif;
-      font-size: 0.84rem;
-      color: var(--ink-muted);
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 1rem;
-    }
-
-    footer.colophon a {
-      color: var(--ink-secondary);
-      text-decoration: none;
-    }
-
-    footer.colophon a:hover {
-      color: var(--accent);
-      text-decoration: underline;
-      text-underline-offset: 3px;
-    }
-
-    @media (max-width: 720px) {
-      .wrapper {
-        padding: 0 1.25rem;
-      }
-
-      .masthead {
-        padding: 2.75rem 0 2rem;
-      }
-
-      .editorial-section,
-      .entry {
-        grid-template-columns: 1fr;
-        gap: 0.65rem;
-      }
-    }
-  </style>
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body id="top">
 
@@ -391,6 +63,13 @@
               America&rsquo;s Longest War: The United States Against Indigenous Nations, 1778&ndash;1911
             </a>
           </h2>
+          <a class="entry-preview" href="https://atrevidoantonio.github.io/indian-wars-history/">
+            <img
+              src="https://atrevidoantonio.github.io/indian-wars-history/og.png"
+              alt="Preview of America's Longest War: The United States Against Indigenous Nations, 1778–1911"
+              loading="lazy"
+            />
+          </a>
           <p>
             Maps at least 2,171 battles, skirmishes, and other engagements fought by the
             U.S. Army, volunteers, militia, and settlers against Indigenous nations,
@@ -414,6 +93,13 @@
               Treaties with Indigenous Nations, 1784&ndash;1911
             </a>
           </h2>
+          <a class="entry-preview" href="https://atrevidoantonio.github.io/indian-treaty-history/#overview">
+            <img
+              src="https://atrevidoantonio.github.io/indian-treaty-history/og.png"
+              alt="Preview of Treaties with Indigenous Nations, 1784–1911"
+              loading="lazy"
+            />
+          </a>
           <p>
             Records the 595 treaties and agreements signed between 1784 and 1911 through
             which the United States took more than 1.5 billion acres from Indigenous
@@ -438,6 +124,13 @@
               A Timeline of the Indian Problem
             </a>
           </h2>
+          <a class="entry-preview" href="https://atrevidoantonio.github.io/indian-treaty-timeline/">
+            <img
+              src="https://atrevidoantonio.github.io/indian-treaty-timeline/og.png"
+              alt="Preview of A Timeline of the Indian Problem"
+              loading="lazy"
+            />
+          </a>
           <p>
             Traces the progression from ratified treaty-making—365 treaties between 1784
             and 1868 taking 1.60 billion acres at a typical stated payment of 1.8 cents
@@ -462,6 +155,13 @@
               Indian Boarding Schools in the United States
             </a>
           </h2>
+          <a class="entry-preview" href="https://atrevidoantonio.github.io/indian-boarding-schools/#overview">
+            <img
+              src="https://atrevidoantonio.github.io/indian-boarding-schools/og.png"
+              alt="Preview of Indian Boarding Schools in the United States"
+              loading="lazy"
+            />
+          </a>
           <p>
             Maps 521 federal and church-operated Indian boarding schools across the United
             States, recording institutional operators, years of operation, Interior

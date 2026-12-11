@@ -3,6 +3,7 @@
   --ink: #161616;
   --ink-secondary: #43423f;
   --ink-muted: #6c6a64;
+  --frame: #e2ded5;
   --accent: #6b1f1a;
   --accent-hover: #491310;
 }
@@ -59,9 +60,8 @@ body {
   display: flex;
   gap: 1.75rem;
   list-style: none;
-  font-size: 0.8rem;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
+  font-size: 0.92rem;
+  font-weight: 500;
 }
 
 .site-nav a {
@@ -81,13 +81,11 @@ body {
 }
 
 .series-label {
-  font-family: "Source Sans 3", -apple-system, BlinkMacSystemFont, sans-serif;
-  font-size: 0.78rem;
-  font-weight: 600;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
+  font-family: "EB Garamond", Georgia, serif;
+  font-size: 1.08rem;
+  font-style: italic;
   color: var(--accent);
-  margin-bottom: 0.9rem;
+  margin-bottom: 0.75rem;
   display: block;
 }
 
@@ -119,12 +117,10 @@ body {
 
 .section-kicker {
   font-family: "Source Sans 3", -apple-system, BlinkMacSystemFont, sans-serif;
-  font-size: 0.76rem;
+  font-size: 0.92rem;
   font-weight: 600;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
   color: var(--ink-muted);
-  padding-top: 0.35rem;
+  padding-top: 0.25rem;
 }
 
 .prose p {
@@ -153,19 +149,18 @@ body {
 
 /* Main Page: Works Catalogue */
 .works-section {
-  padding: 2rem 0 1.5rem;
+  padding: 1.5rem 0 1.5rem;
 }
 
 .entry {
   display: grid;
   grid-template-columns: 185px 1fr;
   gap: 2.25rem;
-  padding: 2.25rem 0;
+  padding: 2.5rem 0;
 }
 
 .entry-meta {
-  font-family: "Source Sans 3", -apple-system, BlinkMacSystemFont, sans-serif;
-  padding-top: 0.25rem;
+  padding-top: 0.2rem;
 }
 
 .entry-years {
@@ -174,14 +169,13 @@ body {
   font-style: italic;
   color: var(--accent);
   display: block;
-  margin-bottom: 0.3rem;
+  margin-bottom: 0.25rem;
 }
 
 .entry-category {
-  font-size: 0.74rem;
-  font-weight: 600;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
+  font-family: "Source Sans 3", -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 0.88rem;
+  font-weight: 400;
   color: var(--ink-muted);
   line-height: 1.45;
   display: block;
@@ -191,7 +185,7 @@ body {
   font-size: 1.65rem;
   font-weight: 500;
   line-height: 1.25;
-  margin-bottom: 0.75rem;
+  margin-bottom: 1rem;
 }
 
 .entry-content h2 a {
@@ -204,18 +198,28 @@ body {
   color: var(--accent);
 }
 
+.entry-preview {
+  display: block;
+  margin-bottom: 1.1rem;
+}
+
+.entry-preview img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--frame);
+}
+
 .entry-content p {
   font-size: 1.1rem;
   color: var(--ink-secondary);
-  margin-bottom: 1.1rem;
+  margin-bottom: 1rem;
 }
 
 .see-link {
   font-family: "Source Sans 3", -apple-system, BlinkMacSystemFont, sans-serif;
-  font-size: 0.84rem;
+  font-size: 0.94rem;
   font-weight: 600;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
   color: var(--accent);
   text-decoration: none;
   transition: color 0.15s ease;
@@ -232,7 +236,7 @@ body {
   font-size: 1.32rem;
   font-weight: 500;
   line-height: 1.35;
-  margin-bottom: 0.3rem;
+  margin-bottom: 0.25rem;
 }
 
 .bib-title a {
@@ -247,7 +251,7 @@ body {
 
 .bib-pub {
   font-family: "Source Sans 3", -apple-system, BlinkMacSystemFont, sans-serif;
-  font-size: 0.84rem;
+  font-size: 0.88rem;
   color: var(--ink-muted);
   margin-bottom: 0.65rem;
 }
@@ -267,11 +271,9 @@ body {
 }
 
 .source-group h3 {
-  font-family: "Source Sans 3", -apple-system, BlinkMacSystemFont, sans-serif;
-  font-size: 0.78rem;
+  font-family: "EB Garamond", Georgia, serif;
+  font-size: 1.18rem;
   font-weight: 600;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
   color: var(--ink);
   margin-bottom: 0.85rem;
 }
@@ -304,7 +306,7 @@ body {
 .info-list {
   list-style: none;
   font-family: "Source Sans 3", -apple-system, BlinkMacSystemFont, sans-serif;
-  font-size: 0.86rem;
+  font-size: 0.88rem;
   line-height: 1.85;
   color: var(--ink-muted);
 }
@@ -362,9 +364,9 @@ body {
 
 .row-date {
   font-family: "Source Sans 3", -apple-system, BlinkMacSystemFont, sans-serif;
-  font-size: 0.84rem;
+  font-size: 0.86rem;
   color: var(--ink-muted);
-  padding-top: 0.2rem;
+  padding-top: 0.18rem;
   font-variant-numeric: tabular-nums;
 }
 
@@ -402,7 +404,7 @@ body {
 footer.colophon {
   padding: 3rem 0 3.5rem;
   font-family: "Source Sans 3", -apple-system, BlinkMacSystemFont, sans-serif;
-  font-size: 0.84rem;
+  font-size: 0.86rem;
   color: var(--ink-muted);
   display: flex;
   justify-content: space-between;
