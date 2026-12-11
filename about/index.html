@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About | Anthony Pérez Eisenbarth</title>
+  <meta name="description" content="Anthony Pérez Eisenbarth — Economist, data scientist, and editor of The Economic Historian." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --paper: #faf9f6;
+      --ink: #161616;
+      --ink-secondary: #43423f;
+      --ink-muted: #6c6a64;
+      --accent: #6b1f1a;
+      --accent-hover: #491310;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      font-size: 16px;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: var(--paper);
+      color: var(--ink);
+      font-family: "EB Garamond", Georgia, "Times New Roman", serif;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .wrapper {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 0 2rem;
+    }
+
+    /* Navigation */
+    .site-header {
+      padding: 1.75rem 0 1rem;
+      font-family: "Source Sans 3", -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+
+    .site-header-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .site-brand {
+      font-family: "EB Garamond", Georgia, serif;
+      font-size: 1.2rem;
+      font-weight: 500;
+      color: var(--ink);
+      text-decoration: none;
+      letter-spacing: -0.01em;
+    }
+
+    .site-nav {
+      display: flex;
+      gap: 1.75rem;
+      list-style: none;
+      font-size: 0.8rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+
+    .site-nav a {
+      color: var(--ink-secondary);
+      text-decoration: none;
+      transition: color 0.15s ease;
+    }
+
+    .site-nav a:hover,
+    .site-nav a.active {
+      color: var(--accent);
+    }
+
+    /* Masthead */
+    .masthead {
+      padding: 3.75rem 0 2.25rem;
+    }
+
+    .series-label {
+      font-family: "Source Sans 3", -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 0.85rem;
+      display: block;
+    }
+
+    .masthead h1 {
+      font-size: clamp(2.2rem, 4.4vw, 3.1rem);
+      font-weight: 500;
+      line-height: 1.15;
+      letter-spacing: -0.015em;
+      color: var(--ink);
+      margin-bottom: 0.85rem;
+    }
+
+    .lead {
+      font-size: 1.24rem;
+      color: var(--ink-secondary);
+      max-width: 700px;
+      line-height: 1.6;
+    }
+
+    /* Two-column sections */
+    .editorial-section {
+      padding: 2.25rem 0;
+      display: grid;
+      grid-template-columns: 185px 1fr;
+      gap: 2.25rem;
+      align-items: start;
+    }
+
+    .section-kicker {
+      font-family: "Source Sans 3", -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 0.76rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      padding-top: 0.35rem;
+    }
+
+    /* Sidebar info / optional portrait */
+    .portrait {
+      width: 100%;
+      max-width: 185px;
+      height: auto;
+      display: block;
+      margin-bottom: 1.25rem;
+      filter: grayscale(10%);
+    }
+
+    .info-list {
+      list-style: none;
+      font-family: "Source Sans 3", -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 0.86rem;
+      line-height: 1.85;
+      color: var(--ink-muted);
+    }
+
+    .info-list a {
+      color: var(--ink-secondary);
+      text-decoration: none;
+      transition: color 0.15s ease;
+    }
+
+    .info-list a:hover {
+      color: var(--accent);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    /* Biography prose */
+    .prose p {
+      font-size: 1.14rem;
+      color: var(--ink);
+      margin-bottom: 1.15rem;
+    }
+
+    .prose p:last-child {
+      margin-bottom: 0;
+    }
+
+    .prose a,
+    .row-body a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    .prose a:hover,
+    .row-body a:hover {
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    /* Structured lists */
+    .item-list {
+      list-style: none;
+    }
+
+    .item-list li {
+      margin-bottom: 1rem;
+      font-size: 1.08rem;
+      color: var(--ink);
+      line-height: 1.55;
+    }
+
+    .item-list li:last-child {
+      margin-bottom: 0;
+    }
+
+    .meta-line {
+      display: block;
+      font-family: "Source Sans 3", -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 0.86rem;
+      color: var(--ink-muted);
+      margin-top: 0.1rem;
+    }
+
+    /* Dated rows (Working papers, Education, Conferences) */
+    .dated-list {
+      list-style: none;
+    }
+
+    .dated-list li {
+      display: grid;
+      grid-template-columns: 95px 1fr;
+      gap: 1.25rem;
+      margin-bottom: 0.85rem;
+      font-size: 1.06rem;
+      line-height: 1.55;
+    }
+
+    .dated-list li:last-child {
+      margin-bottom: 0;
+    }
+
+    .row-date {
+      font-family: "Source Sans 3", -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 0.84rem;
+      color: var(--ink-muted);
+      padding-top: 0.2rem;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .row-body {
+      color: var(--ink);
+    }
+
+    .row-sub {
+      display: block;
+      font-size: 0.98rem;
+      color: var(--ink-secondary);
+    }
+
+    /* Research areas & Affiliations */
+    .areas-text {
+      font-size: 1.08rem;
+      color: var(--ink-secondary);
+      line-height: 1.75;
+    }
+
+    .areas-text p {
+      margin-bottom: 0.5rem;
+    }
+
+    .areas-text p:last-child {
+      margin-bottom: 0;
+    }
+
+    .inline-list {
+      list-style: none;
+      font-size: 1.06rem;
+      color: var(--ink-secondary);
+      line-height: 1.8;
+    }
+
+    /* Footer */
+    footer.colophon {
+      padding: 3rem 0 3.5rem;
+      font-family: "Source Sans 3", -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 0.84rem;
+      color: var(--ink-muted);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    footer.colophon a {
+      color: var(--ink-secondary);
+      text-decoration: none;
+    }
+
+    footer.colophon a:hover {
+      color: var(--accent);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    @media (max-width: 720px) {
+      .wrapper {
+        padding: 0 1.25rem;
+      }
+
+      .masthead {
+        padding: 2.75rem 0 1.75rem;
+      }
+
+      .editorial-section {
+        grid-template-columns: 1fr;
+        gap: 0.75rem;
+      }
+
+      .dated-list li {
+        grid-template-columns: 1fr;
+        gap: 0.15rem;
+        margin-bottom: 1.1rem;
+      }
+    }
+  </style>
+</head>
+<body id="top">
+
+  <header class="site-header">
+    <div class="wrapper site-header-inner">
+      <a class="site-brand" href="../">U.S.–Indigenous Historical Archive</a>
+      <nav aria-label="Primary navigation">
+        <ul class="site-nav">
+          <li><a href="../">Archive</a></li>
+          <li><a href="./" class="active">About</a></li>
+          <li><a href="https://adefuncteconomist.substack.com/" target="_blank" rel="noopener">Writing</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrapper">
+    <section class="masthead">
+      <span class="series-label">About</span>
+      <h1>Anthony P&eacute;rez Eisenbarth</h1>
+      <p class="lead">
+        Economist and data scientist working in political economy, labor markets,
+        macrodynamics, and economic history.
+      </p>
+    </section>
+
+    <section class="editorial-section">
+      <div>
+        <!-- Optional: upload a photo to assets/portrait.jpg and uncomment the line below -->
+        <!-- <img class="portrait" src="../assets/portrait.jpg" alt="Anthony Pérez Eisenbarth" /> -->
+
+        <ul class="info-list">
+          <li><a href="mailto:ageisenbarth@gmail.com">ageisenbarth@gmail.com</a></li>
+          <li><a href="https://economic-historian.com" target="_blank" rel="noopener">The Economic Historian</a></li>
+          <li><a href="https://adefuncteconomist.substack.com/" target="_blank" rel="noopener">A Defunct Economist</a></li>
+          <li><a href="https://www.linkedin.com/in/anthony-eisenbarth-76b500ba" target="_blank" rel="noopener">LinkedIn</a></li>
+          <!-- Optional: upload your CV PDF to assets/cv.pdf and uncomment the line below -->
+          <!-- <li><a href="../assets/cv.pdf" target="_blank" rel="noopener">Curriculum Vit&aelig; (PDF)</a></li> -->
+        </ul>
+      </div>
+
+      <div class="prose">
+        <p>
+          Anthony P&eacute;rez Eisenbarth is an economist and data scientist writing
+          from a Marxian political economy perspective. His
+          research examines local labor market wage inequality, macroeconomic
+          distribution, the history of economic thought, and the historical political
+          economy of settler colonialism and primitive accumulation.
+        </p>
+        <p>
+          He completed graduate training in economics at the University of Utah and
+          the University of Missouri&ndash;Kansas City, where he earned an M.A. in
+          Economics, passed Ph.D. qualifying examinations, and taught courses in
+          microeconomics, macroeconomics, and monetary theory. He previously worked
+          as a Research Assistant at the Global Institute for Sustainable Prosperity
+          and has served as a referee for the <em>Journal for Labour Market Research</em>.
+        </p>
+        <p>
+          Outside academia, he has worked as a data scientist specializing in
+          Bayesian modeling, causal inference, and time-series forecasting at Sono
+          Bello, Microsoft, Logic 20/20, and Meta Reality Labs.
+          He is editor of
+          <a href="https://economic-historian.com" target="_blank" rel="noopener"><em>The Economic Historian</em></a>,
+          writes essays at
+          <a href="https://adefuncteconomist.substack.com/" target="_blank" rel="noopener"><em>A Defunct Economist</em></a>,
+          and maintains the <a href="../">archives</a> on this site.
+        </p>
+      </div>
+    </section>
+
+    <section class="editorial-section" id="research">
+      <div class="section-kicker">Research Areas</div>
+      <div class="areas-text">
+        <p>Labor Economics &middot; Macroeconomic Theory &middot; History of Economic Thought</p>
+        <p>Wage Inequality &middot; Economics of Immigration &middot; Macrodynamics</p>
+        <p>Econometrics &middot; Bayesian Statistics &middot; Causal Inference</p>
+      </div>
+    </section>
+
+    <section class="editorial-section" id="publications">
+      <div class="section-kicker">Publications</div>
+      <ul class="item-list">
+        <li>
+          &ldquo;The Evolution of Wage Inequality within U.S. Local Labor Markets.&rdquo;
+          <span class="meta-line"><em>Journal for Labour Market Research</em>, 2022. With Zhuo Fu Chen.</span>
+        </li>
+        <li>
+          &ldquo;Veblen&rsquo;s Higher Learning and On-Line Education.&rdquo;
+          <span class="meta-line"><em>International Journal of Pluralism and Economics Education</em>, 2018. With Scott McConnell and Brian Eisenbarth.</span>
+        </li>
+      </ul>
+    </section>
+
+    <section class="editorial-section" id="working-papers">
+      <div class="section-kicker">Working Papers</div>
+      <ul class="dated-list">
+        <li>
+          <span class="row-date">2026</span>
+          <span class="row-body">&ldquo;Supervision, Job Loss, and the Wage Structure&rdquo;</span>
+        </li>
+        <li>
+          <span class="row-date">2023</span>
+          <span class="row-body">&ldquo;The Long-Run Determinants of Income Inequality&rdquo;</span>
+        </li>
+        <li>
+          <span class="row-date">2022</span>
+          <span class="row-body">&ldquo;Wage Profiles of Labor Market Entrants, 1970&ndash;2020&rdquo;</span>
+        </li>
+        <li>
+          <span class="row-date">2018</span>
+          <span class="row-body">&ldquo;Local Labor Market Wage Inequality&rdquo;</span>
+        </li>
+        <li>
+          <span class="row-date">2017</span>
+          <span class="row-body">&ldquo;The Effect of Immigration on the Native Wage Distribution: A Local Labor Market Approach&rdquo;</span>
+        </li>
+        <li>
+          <span class="row-date">2017</span>
+          <span class="row-body">&ldquo;Effort, Search, and Unemployment&rdquo;</span>
+        </li>
+        <li>
+          <span class="row-date">2017</span>
+          <span class="row-body">&ldquo;Debt, Deficits, and Inequality&rdquo;</span>
+        </li>
+        <li>
+          <span class="row-date">2016</span>
+          <span class="row-body">&ldquo;Settlers, Colonialism, and Primitive Accumulation&rdquo;</span>
+        </li>
+        <li>
+          <span class="row-date">2016</span>
+          <span class="row-body">&ldquo;Productivity, Output, and Unemployment&rdquo;</span>
+        </li>
+        <li>
+          <span class="row-date">2015</span>
+          <span class="row-body">&ldquo;Distribution and Goodwin Cycles&rdquo;</span>
+        </li>
+      </ul>
+    </section>
+
+    <section class="editorial-section" id="conferences">
+      <div class="section-kicker">Conferences &amp; Service</div>
+      <ul class="dated-list">
+        <li>
+          <span class="row-date">Editor</span>
+          <span class="row-body">
+            <a href="https://economic-historian.com" target="_blank" rel="noopener"><em>The Economic Historian</em></a>
+          </span>
+        </li>
+        <li>
+          <span class="row-date">Referee</span>
+          <span class="row-body"><em>Journal for Labour Market Research</em></span>
+        </li>
+        <li>
+          <span class="row-date">Mar 2019</span>
+          <span class="row-body">
+            Eastern Economic Association
+            <span class="row-sub">&ldquo;The Evolution of Wage Inequality within U.S. Local Labor Markets,&rdquo; with Zhuo Fu Chen.</span>
+          </span>
+        </li>
+        <li>
+          <span class="row-date">Oct 2017</span>
+          <span class="row-body">
+            Missouri Valley Economic Association
+            <span class="row-sub">&ldquo;Debt, Growth, and Inequality,&rdquo; with Zhuo Fu Chen and Richard Twumasi.</span>
+          </span>
+        </li>
+        <li>
+          <span class="row-date">Apr 2017</span>
+          <span class="row-body">
+            Association for Institutional Thought
+            <span class="row-sub">&ldquo;The Undertaker and the Entrepreneur: Veblen&rsquo;s and Schumpeter&rsquo;s Views of Entrepreneurial Activity.&rdquo;</span>
+          </span>
+        </li>
+      </ul>
+    </section>
+
+    <section class="editorial-section" id="education">
+      <div class="section-kicker">Education</div>
+      <ul class="dated-list">
+        <li>
+          <span class="row-date">2018&ndash;2019</span>
+          <span class="row-body">
+            Ph.D. Program, Economics
+            <span class="row-sub">University of Utah</span>
+          </span>
+        </li>
+        <li>
+          <span class="row-date">2015&ndash;2018</span>
+          <span class="row-body">
+            Ph.D. Program, Economics
+            <span class="row-sub">University of Missouri&ndash;Kansas City &mdash; Passed Ph.D. qualifying examinations</span>
+          </span>
+        </li>
+        <li>
+          <span class="row-date">2015&ndash;2017</span>
+          <span class="row-body">
+            Master of Arts, Economics
+            <span class="row-sub">University of Missouri&ndash;Kansas City</span>
+          </span>
+        </li>
+        <li>
+          <span class="row-date">2013&ndash;2015</span>
+          <span class="row-body">
+            Bachelor of Science, Economics
+            <span class="row-sub">Eastern Oregon University</span>
+          </span>
+        </li>
+      </ul>
+    </section>
+
+    <section class="editorial-section" id="affiliations">
+      <div class="section-kicker">Affiliations</div>
+      <ul class="inline-list">
+        <li>Union for Radical Political Economics</li>
+        <li>Association for Institutional Thought</li>
+        <li>American Economic Association</li>
+        <li>Econometric Society</li>
+        <li>Eastern Economic Association</li>
+      </ul>
+    </section>
+
+    <footer class="colophon">
+      <a href="../">&larr; Return to Archive</a>
+      <a href="#top">Return to top &uarr;</a>
+    </footer>
+  </main>
+
+</body>
+</html>
