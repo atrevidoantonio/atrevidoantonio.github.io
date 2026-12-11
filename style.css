@@ -22,7 +22,7 @@ html {
 body {
   background-color: var(--paper);
   color: var(--ink);
-  font-family: "EB Garamond", Georgia, "Times New Roman", serif;
+  font-family: Spectral, Georgia, serif;
   line-height: 1.7;
   -webkit-font-smoothing: antialiased;
 }
@@ -36,7 +36,7 @@ body {
 /* Navigation */
 .site-header {
   padding: 1.75rem 0 1rem;
-  font-family: "Source Sans 3", -apple-system, BlinkMacSystemFont, sans-serif;
+  font-family: Roboto, system-ui, sans-serif;
 }
 
 .site-header-inner {
@@ -48,7 +48,7 @@ body {
 }
 
 .site-brand {
-  font-family: "EB Garamond", Georgia, serif;
+  font-family: Spectral, Georgia, serif;
   font-size: 1.2rem;
   font-weight: 500;
   color: var(--ink);
@@ -81,7 +81,7 @@ body {
 }
 
 .series-label {
-  font-family: "EB Garamond", Georgia, serif;
+  font-family: Spectral, Georgia, serif;
   font-size: 1.08rem;
   font-style: italic;
   color: var(--accent);
@@ -90,7 +90,7 @@ body {
 }
 
 .masthead h1 {
-  font-size: clamp(2.2rem, 4.4vw, 3.15rem);
+  font-size: clamp(2rem, 4vw, 2.8rem);
   font-weight: 500;
   line-height: 1.15;
   letter-spacing: -0.015em;
@@ -100,7 +100,7 @@ body {
 }
 
 .lead {
-  font-size: 1.24rem;
+  font-size: 1.15rem;
   color: var(--ink-secondary);
   max-width: 730px;
   line-height: 1.6;
@@ -116,7 +116,7 @@ body {
 }
 
 .section-kicker {
-  font-family: "Source Sans 3", -apple-system, BlinkMacSystemFont, sans-serif;
+  font-family: Roboto, system-ui, sans-serif;
   font-size: 0.92rem;
   font-weight: 600;
   color: var(--ink-muted);
@@ -124,7 +124,7 @@ body {
 }
 
 .prose p {
-  font-size: 1.14rem;
+  font-size: 1.06rem;
   color: var(--ink);
   margin-bottom: 1.1rem;
 }
@@ -164,7 +164,7 @@ body {
 }
 
 .entry-years {
-  font-family: "EB Garamond", Georgia, serif;
+  font-family: Spectral, Georgia, serif;
   font-size: 1.2rem;
   font-style: italic;
   color: var(--accent);
@@ -173,7 +173,7 @@ body {
 }
 
 .entry-category {
-  font-family: "Source Sans 3", -apple-system, BlinkMacSystemFont, sans-serif;
+  font-family: Roboto, system-ui, sans-serif;
   font-size: 0.88rem;
   font-weight: 400;
   color: var(--ink-muted);
@@ -182,7 +182,7 @@ body {
 }
 
 .entry-content h2 {
-  font-size: 1.65rem;
+  font-size: 1.5rem;
   font-weight: 500;
   line-height: 1.25;
   margin-bottom: 1rem;
@@ -211,24 +211,9 @@ body {
 }
 
 .entry-content p {
-  font-size: 1.1rem;
+  font-size: 1.02rem;
   color: var(--ink-secondary);
   margin-bottom: 1rem;
-}
-
-.see-link {
-  font-family: "Source Sans 3", -apple-system, BlinkMacSystemFont, sans-serif;
-  font-size: 0.94rem;
-  font-weight: 600;
-  color: var(--accent);
-  text-decoration: none;
-  transition: color 0.15s ease;
-}
-
-.see-link:hover {
-  color: var(--accent-hover);
-  text-decoration: underline;
-  text-underline-offset: 4px;
 }
 
 /* Main Page: Associated Writing */
@@ -250,7 +235,7 @@ body {
 }
 
 .bib-pub {
-  font-family: "Source Sans 3", -apple-system, BlinkMacSystemFont, sans-serif;
+  font-family: Roboto, system-ui, sans-serif;
   font-size: 0.88rem;
   color: var(--ink-muted);
   margin-bottom: 0.65rem;
@@ -271,7 +256,7 @@ body {
 }
 
 .source-group h3 {
-  font-family: "EB Garamond", Georgia, serif;
+  font-family: Spectral, Georgia, serif;
   font-size: 1.18rem;
   font-weight: 600;
   color: var(--ink);
@@ -305,7 +290,7 @@ body {
 
 .info-list {
   list-style: none;
-  font-family: "Source Sans 3", -apple-system, BlinkMacSystemFont, sans-serif;
+  font-family: Roboto, system-ui, sans-serif;
   font-size: 0.88rem;
   line-height: 1.85;
   color: var(--ink-muted);
@@ -343,7 +328,7 @@ body {
 
 .meta-line {
   display: block;
-  font-family: "Source Sans 3", -apple-system, BlinkMacSystemFont, sans-serif;
+  font-family: Roboto, system-ui, sans-serif;
   font-size: 0.86rem;
   color: var(--ink-muted);
   margin-top: 0.1rem;
@@ -363,7 +348,7 @@ body {
 }
 
 .row-date {
-  font-family: "Source Sans 3", -apple-system, BlinkMacSystemFont, sans-serif;
+  font-family: Roboto, system-ui, sans-serif;
   font-size: 0.86rem;
   color: var(--ink-muted);
   padding-top: 0.18rem;
@@ -403,7 +388,7 @@ body {
 /* Footer */
 footer.colophon {
   padding: 3rem 0 3.5rem;
-  font-family: "Source Sans 3", -apple-system, BlinkMacSystemFont, sans-serif;
+  font-family: Roboto, system-ui, sans-serif;
   font-size: 0.86rem;
   color: var(--ink-muted);
   display: flex;
