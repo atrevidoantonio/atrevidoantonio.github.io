@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="format-detection" content="telephone=no, address=no, date=no, email=no" />
+  <title>{% if pageTitle %}{{ pageTitle }} | {% endif %}{{ site.title }}</title>
+  <meta name="description" content="{{ description or site.description }}" />
+  <link rel="icon" href="data:," />
+  <link rel="canonical" href="{{ site.url }}{{ page.url }}" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="{{ site.title }}" />
+  <meta property="og:description" content="{{ description or site.description }}" />
+  <meta property="og:url" content="{{ site.url }}{{ page.url }}" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=IBM+Plex+Sans:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/assets/css/site.css" />
+</head>
+<body class="{{ bodyClass }}">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header{% if headerLight %} site-header-light{% endif %}">
+    <div class="wrapper site-header-inner">
+      <a href="/" class="site-wordmark">{{ site.title }}</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav id="site-nav" class="site-nav" aria-label="Primary">
+        <a href="/#research">Research</a>
+        <a href="/#publications">Publications</a>
+        <a href="/#working-papers">Working Papers</a>
+        <a href="/#education">Education</a>
+        <a href="https://bloodandfire.org" target="_blank" rel="noopener">Letters of Blood and Fire</a>
+      </nav>
+    </div>
+  </header>
+
+  {{ content | safe }}
+
+  <footer class="site-footer">
+    <div class="wrapper footer-base">
+      <span>&copy; {{ site.year }} {{ site.title }}</span>
+    </div>
+  </footer>
+
+  <script src="/assets/js/site.js" defer></script>
+</body>
+</html>
